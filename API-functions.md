@@ -38,7 +38,7 @@ print("time to tick " .. nixware.time_to_tick(100))
 ```
 ---
 ### `nixware.ticks_to_time(int ticks)`
-convert ticks to time in seconds
+convert ticks to time 
 
 return: int time
 

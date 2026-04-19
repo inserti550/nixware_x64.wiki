@@ -1,4 +1,4 @@
-## 1. Getting Start!
+# 1. Getting Start!
 So, let's start with the basics of how to load scripts.
 I assume that you have used a computer before and know how to use it.
 all you need is
@@ -13,5 +13,5 @@ If you don't see your script, make sure you set its ending and not its name. by 
 You can select your script in the section on the left and click Load script. Nothing will change in the game menu, but if you do this on a server or in a single player game, you will be able to see the result from the example in the console (~)
 If you successfully completed this stage, you can be sure that you have completed elementary school without cheats.
 
-## Next steps
+### Next steps
 - [API functions](https://github.com/inserti550/nixware_x64/wiki/API-functions) — API functions

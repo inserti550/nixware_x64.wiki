@@ -14,5 +14,4 @@ You can select your script in the section on the left and click Load script. Not
 If you successfully completed this stage, you can be sure that you have completed elementary school without cheats.
 
 ## Next steps
-- [Functions](Functions) — API functions
-- [Examples](Examples) — Example scripts
+- [API functions](API functions) — API functions

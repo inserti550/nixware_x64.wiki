@@ -21,11 +21,13 @@ end)
 Opens console if it has not been done before.
 
 return: none
+
 ---
 ### `nixware.detach_console()`
 Close console
 
 return: none
+
 ---
 ### `nixware.time_to_tick(int time)`
 Convert time to tick
@@ -77,6 +79,7 @@ Set the local player's view angles directly via the engine
 Suitable for simple aimbot
 
 return: none
+
 ---
 ### `nixware.get_convar(string name)`
 
@@ -129,12 +132,15 @@ return: int
 Get current mouse Y delta from the user command.
 
 return: int
+
 ---
+
 ### `nixware.cmd.get_buttons()`
 
 Get the current button bitfield from the user command.
 
 return: int
+
 example:
 ```lua
 hook.Add("CreateMove", "check_jump", function()
@@ -150,7 +156,9 @@ end)
 Get the current command number from the user command.
 
 return: int
+
 ---
+
 ### `nixware.cmd.cmd_set_view_angles(vector angles)`
 
 Set view angles directly in the user command (affects movement direction).
